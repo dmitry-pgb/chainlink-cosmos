@@ -1,6 +1,5 @@
 name: e2e_tests
 on:
-  push:
   workflow_call:
     inputs:
       repo_name:
